@@ -1,0 +1,1 @@
+# Practice-Problem-Find-the-smallest-Number-and-Its-Position
